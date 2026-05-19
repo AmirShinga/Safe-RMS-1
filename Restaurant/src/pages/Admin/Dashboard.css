@@ -1,0 +1,229 @@
+.admin-dashboard-wrapper {
+    min-height: 100vh;
+    background: var(--bg);
+  }
+  
+  .admin-dashboard-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+  }
+  
+  .admin-header {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+  
+  .admin-header h1 {
+    font-size: 3.2rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+  }
+  
+  .admin-header p {
+    color: var(--text-secondary);
+    font-size: 1.4rem;
+  }
+  
+  .admin-section {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 3rem;
+    margin-bottom: 4rem;
+    box-shadow: var(--card-shadow-lg);
+  }
+  
+  .admin-section h2 {
+    font-size: 2.2rem;
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+    text-align: center;
+    position: relative;
+  }
+  
+  .admin-section h2::after {
+    content: '';
+    width: 120px;
+    height: 5px;
+    background: var(--primary);
+    display: block;
+    margin: 1rem auto 0;
+    border-radius: 3px;
+  }
+  
+  .table-container {
+    overflow-x: auto;
+    margin-top: 1rem;
+  }
+  
+  .admin-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .admin-table th {
+    background: var(--primary);
+    color: white;
+    padding: 1.5rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+  
+  .admin-table td {
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border);
+    font-size: 1rem;
+  }
+  
+  .admin-table tr:hover {
+    background: var(--table-hover);
+  }
+  
+  .no-data {
+    text-align: center;
+    padding: 4rem;
+    color: var(--text-secondary);
+    font-size: 1.3rem;
+  }
+  
+  .action-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  
+  .action-btn.edit {
+    background: var(--primary);
+    color: white;
+  }
+  
+  .action-btn.edit:hover {
+    background: var(--primary-hover);
+  }
+  
+  .action-btn.delete {
+    background: var(--danger);
+    color: white;
+  }
+  
+  .action-btn.delete:hover {
+    background: var(--danger-hover);
+  }
+  
+  .create-btn {
+    background: var(--success);
+    color: white;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 14px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto 2.5rem;
+    transition: all 0.3s;
+  }
+  
+  .create-btn:hover {
+    background: var(--success-dark);
+    transform: translateY(-3px);
+  }
+  
+  .status-badge {
+    padding: 0.6rem 1.2rem;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  
+  .pending {
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+  
+  .paid {
+    background: var(--success-light);
+    color: var(--success);
+  }
+  
+  /* Mobile */
+  @media (max-width: 992px) {
+    .admin-header h1 {
+      font-size: 2.5rem;
+    }
+  
+    .admin-section {
+      padding: 2rem;
+    }
+  
+    .admin-table th, .admin-table td {
+      padding: 1rem;
+      font-size: 0.95rem;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .admin-header h1 {
+      font-size: 2.2rem;
+    }
+  
+    .admin-section h2 {
+      font-size: 1.8rem;
+    }
+  
+    .create-btn {
+      width: 100%;
+    }
+  }
+  
+  .admin-section h3 {
+    font-size: 1.6rem;
+    margin: 2rem 0 1rem;
+    color: var(--text-table-header);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.5rem;
+  }
+  
+  .admin-section h3:first-child {
+    margin-top: 0;
+  }
+  
+  .orders-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1.5rem 0 2rem;
+  }
+  
+  .orders-tab {
+    padding: 0.7rem 1.4rem;
+    border-radius: 50px;
+    background: var(--bg-alt);
+    color: var(--text-table-header);
+    font-weight: 600;
+    border: 1px solid var(--border);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .orders-tab:hover {
+    background: var(--primary-light);
+    border-color: var(--primary);
+  }
+  
+  .orders-tab.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+  }
+  
+  .loading-text {
+    text-align: center;
+    padding: 4rem;
+    font-size: 1.3rem;
+    color: var(--text-secondary);
+  }

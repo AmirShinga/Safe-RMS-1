@@ -1,0 +1,179 @@
+.wallet-management-wrapper {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.wallet-management-container {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: var(--card-shadow);
+}
+
+.wallet-management-container h1 {
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.wallet-management-container p {
+  text-align: center;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.tab-buttons {
+  display: flex;
+  margin-bottom: 2rem;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  background: var(--bg);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tab-btn.active {
+  background: var(--card-bg);
+  color: var(--text-primary);
+  box-shadow: inset 0 -3px 0 var(--primary);
+}
+
+.credit-tab.active {
+  box-shadow: inset 0 -3px 0 var(--primary);
+}
+
+.withdraw-tab.active {
+  box-shadow: inset 0 -3px 0 var(--danger);
+}
+
+.form-section {
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+}
+
+.credit-section {
+  border-color: var(--primary);
+}
+
+.withdraw-section {
+  border-color: var(--danger);
+}
+
+.form-section h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.input-group {
+  margin-bottom: 1.5rem;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.9rem;
+  border: 1px solid var(--border-input);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.orange-btn {
+  width: 100%;
+  padding: 1rem;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.orange-btn:hover {
+  background: var(--primary-hover);
+}
+
+.red-btn {
+  width: 100%;
+  padding: 1rem;
+  background: var(--danger);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.red-btn:hover {
+  background: var(--danger-hover);
+}
+
+.global-message,
+.form-message {
+  text-align: center;
+  font-weight: 600;
+  margin: 1rem 0;
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.success {
+  background: var(--success-light);
+  color: var(--success-dark);
+}
+
+.error {
+  background: var(--danger-bg);
+  color: var(--danger-hover);
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .wallet-management-container {
+    padding: 1.5rem;
+  }
+
+  .tab-buttons {
+    flex-direction: column;
+  }
+
+  .tab-btn {
+    border-radius: 0;
+  }
+
+  .tab-btn:first-child {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+  }
+
+  .tab-btn:last-child {
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+  }
+}

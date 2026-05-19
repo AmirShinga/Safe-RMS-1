@@ -1,0 +1,90 @@
+.custom-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: var(--modal-overlay);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1500;
+    backdrop-filter: blur(4px);
+  }
+  
+  .custom-modal-content {
+    background: var(--card-bg);
+    border-radius: 16px;
+    width: 90%;
+    max-width: 440px;
+    padding: 2rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    animation: modalFadeIn 0.3s ease-out;
+  }
+  
+  .modal-title {
+    margin: 0 0 1.25rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    text-align: center;
+  }
+  
+  .modal-message {
+    margin: 0 0 1.5rem;
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    text-align: center;
+    white-space: pre-wrap;
+  }
+  
+  .modal-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  
+  .modal-btn {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    min-width: 110px;
+  }
+  
+  .modal-btn.confirm {
+    background: var(--primary);
+    color: white;
+  }
+  
+  .modal-btn.confirm:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+  }
+  
+  .modal-btn.cancel {
+    background: var(--btn-secondary-bg);
+    color: var(--btn-secondary-text);
+  }
+
+  .modal-btn.cancel:hover {
+    background: var(--border-input);
+  }
+
+  @keyframes modalFadeIn {
+    from { opacity: 0; transform: translateY(20px) scale(0.95); }
+    to   { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  
+  /* Responsive */
+  @media (max-width: 480px) {
+    .custom-modal-content {
+      padding: 1.5rem;
+    }
+    .modal-actions {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }

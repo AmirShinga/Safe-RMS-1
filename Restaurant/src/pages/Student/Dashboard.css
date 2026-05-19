@@ -1,0 +1,422 @@
+/* =====================================
+   Student Dashboard - Main Styles
+   ===================================== */
+
+   .dashboard-wrapper {
+    min-height: 100vh;
+    background: var(--bg);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+  
+  .dashboard-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+  }
+  
+  /* Header */
+  .dashboard-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+  }
+  
+  .dashboard-header h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+  }
+  
+  .dashboard-header p {
+    color: var(--text-secondary);
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .last-updated {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+  
+  /* Grid Layout */
+  .dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  /* Cards - Base Styles */
+  .wallet-card,
+  .profile-card,
+  .transactions-card,
+  .orders-card,
+  .pending-payments-card {
+    background: var(--card-bg);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: var(--card-shadow-sm);
+    border: 1px solid var(--border);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .wallet-card:hover,
+  .profile-card:hover,
+  .transactions-card:hover,
+  .orders-card:hover,
+  .pending-payments-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+  }
+  
+  /* Card Headers */
+  .card-header h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 1.2rem;
+    text-align: center;
+  }
+  
+  /* Wallet */
+  .balance-amount {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: var(--primary);
+    text-align: center;
+    margin: 1.5rem 0;
+  }
+  
+  /* Buttons */
+  .orange-btn {
+    width: 100%;
+    padding: 0.9rem;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 0.75rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .orange-btn:hover {
+    background: var(--primary-hover);
+  }
+  
+  /* Profile */
+  .profile-info p {
+    margin: 0.9rem 0;
+    font-size: 1rem;
+    color: var(--text-secondary);
+  }
+  
+  .profile-info strong {
+    color: var(--text-primary);
+  }
+  
+  /* Transaction History */
+  .transactions-list {
+    max-height: 360px;
+    overflow-y: auto;
+  }
+  
+  .transaction-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    margin-bottom: 0.8rem;
+    background: var(--table-hover);
+    border: 1px solid var(--border);
+  }
+  
+  .transaction-item.topup {
+    border-left: 4px solid var(--success);
+  }
+  
+  .transaction-item.payment {
+    border-left: 4px solid var(--primary);
+  }
+  
+  .tx-details p {
+    margin: 0.3rem 0;
+  }
+  
+  .tx-date {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+  }
+  
+  .tx-amount {
+    font-size: 1.25rem;
+    font-weight: 700;
+    min-width: 100px;
+    text-align: right;
+  }
+  
+  .tx-amount.positive {     color: var(--success); }
+  .tx-amount.negative { color: var(--primary); }
+  
+  .monthly-totals {
+    text-align: center;
+    font-weight: 600;
+    color: var(--text-table-header);
+    margin: 1rem 0;
+    font-size: 1rem;
+  }
+  
+  /* Recent Orders */
+  .orders-list {
+    max-height: 360px;
+    overflow-y: auto;
+  }
+  
+  .order-item {
+    padding: 1.2rem;
+    border-radius: 0.75rem;
+    margin-bottom: 0.8rem;
+    background: var(--table-hover);
+    border: 1px solid var(--border);
+  }
+  
+  .order-date {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+  }
+  
+  .order-items {
+    font-size: 1rem;
+    margin: 0.4rem 0;
+  }
+  
+  .order-total {
+    font-size: 1.3rem;
+    font-weight: 700;
+  }
+  
+  .order-method {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+  }
+  
+  .status-badge {
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.85rem;
+  }
+  
+  .pending-badge {
+    background: var(--warning-bg);
+    color: var(--warning-text);
+  }
+  
+  .paid-badge {
+    background: var(--success-light);
+    color: var(--success-dark);
+  }
+  
+  /* Pending Payments */
+  .pending-payments-card {
+    background: var(--danger-bg);
+    border: 1px solid var(--danger);
+    margin-top: 1.5rem;
+  }
+  
+  .pending-summary {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--danger-hover);
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  
+  .pending-list {
+    max-height: 300px;
+    overflow-y: auto;
+  }
+  
+  .pending-item {
+    padding: 1rem;
+    border-bottom: 1px solid var(--danger);
+    background: var(--card-bg);
+    border-radius: 0.5rem;
+    margin-bottom: 0.6rem;
+  }
+  
+  .pending-date, .pending-items, .pending-total, .pending-duration {
+    margin: 0.3rem 0;
+  }
+  
+  .pending-duration {
+    color: var(--danger);
+    font-weight: bold;
+  }
+  
+  /* Modal */
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: var(--modal-overlay);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .modal {
+    background: var(--card-bg);
+    border-radius: 1rem;
+    padding: 1.8rem;
+    max-width: 480px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  }
+  
+  .modal h2 {
+    font-size: 1.9rem;
+    margin-bottom: 1rem;
+  }
+  
+  .bank-details {
+    background: var(--input-bg);
+    padding: 1.2rem;
+    border-radius: 0.8rem;
+    margin: 1.2rem 0;
+  }
+  
+  .bank-details p {
+    margin: 0.6rem 0;
+  }
+  
+  .instructions ol {
+    text-align: left;
+    padding-left: 1.4rem;
+    margin: 1.5rem 0;
+  }
+  
+  .instructions li {
+    margin-bottom: 0.6rem;
+  }
+  
+  /* Loading & Errors */
+  .loading-text, .no-data, .no-orders, .no-transactions, .no-pending {
+    text-align: center;
+    padding: 2.5rem 1rem;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+  }
+  
+  .error-banner {
+    background: var(--danger-bg);
+    color: var(--danger-hover);
+    padding: 1rem;
+    border-radius: 0.8rem;
+    margin: 1rem 0;
+    text-align: center;
+  }
+  
+  .retry-btn {
+    margin-top: 0.8rem;
+    padding: 0.6rem 1.2rem;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 0.6rem;
+    cursor: pointer;
+  }
+  
+  /* =====================================
+     Mobile & Responsive Adjustments
+     ===================================== */
+  
+  @media (min-width: 769px) {
+    .dashboard-container {
+      padding: 2.5rem 1.5rem;
+    }
+  
+    .dashboard-grid {
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 2rem;
+    }
+  
+    .large-card {
+      grid-column: span 2;
+    }
+  
+    .balance-amount {
+      font-size: 3.2rem;
+    }
+  
+    .card-header h2 {
+      font-size: 1.6rem;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .dashboard-container {
+      padding: 1rem 0.8rem;
+    }
+  
+    .dashboard-header h1 {
+      font-size: 2rem;
+    }
+  
+    .dashboard-header p {
+      font-size: 1rem;
+    }
+  
+    .balance-amount {
+      font-size: 2.4rem;
+    }
+  
+    .card-header h2 {
+      font-size: 1.4rem;
+    }
+  
+    .transaction-item, .order-item, .pending-item {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.8rem;
+    }
+  
+    .tx-amount, .order-total, .pending-total {
+      align-self: flex-end;
+    }
+  
+    .status-badge {
+      align-self: flex-end;
+    }
+  
+    .modal {
+      width: 95%;
+      padding: 1.5rem;
+    }
+  
+    .modal h2 {
+      font-size: 1.7rem;
+    }
+  
+    .pending-summary {
+      font-size: 1rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .dashboard-header h1 {
+      font-size: 1.7rem;
+    }
+  
+    .balance-amount {
+      font-size: 2rem;
+    }
+  
+    .orange-btn {
+      padding: 0.8rem;
+      font-size: 1rem;
+    }
+  }

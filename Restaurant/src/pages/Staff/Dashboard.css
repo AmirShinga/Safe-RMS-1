@@ -1,0 +1,107 @@
+.staff-dashboard-wrapper {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.staff-dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.staff-dashboard-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.staff-dashboard-header h1 {
+  font-size: 2.5rem;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.staff-dashboard-header p {
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+}
+
+.staff-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.stat-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 2.5rem;
+  text-align: center;
+  box-shadow: var(--card-shadow);
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: all 0.3s;
+  position: relative;
+}
+
+.stat-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--card-shadow-lg);
+}
+
+.card-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+.stat-value {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin: 1rem 0;
+}
+
+.stat-label {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.stat-card.wallet .stat-value {
+  color: var(--success, #22c55e);
+  font-size: 2rem;
+}
+
+.pending-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: var(--danger);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .staff-dashboard-header h1 {
+    font-size: 2rem;
+  }
+
+  .stat-card {
+    padding: 2rem;
+  }
+
+  .stat-value {
+    font-size: 2.5rem;
+  }
+
+  .card-icon {
+    font-size: 3rem;
+  }
+}

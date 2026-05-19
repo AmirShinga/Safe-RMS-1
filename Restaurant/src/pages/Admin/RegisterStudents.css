@@ -1,0 +1,184 @@
+.register-students-wrapper {
+    min-height: 100vh;
+    background: var(--bg);
+  }
+  
+  .register-students-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+  }
+  
+  .register-students-container h1 {
+    text-align: center;
+    font-size: 2.8rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+  }
+  
+  .register-students-container > p {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 1.3rem;
+    margin-bottom: 4rem;
+  }
+  
+  .mode-selector {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+  }
+  
+  .mode-selector button {
+    padding: 14px 40px;
+    font-size: 1.2rem;
+    background: var(--btn-secondary-bg);
+    color: var(--btn-secondary-text);
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+  }
+  
+  .mode-selector button.active {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(249, 115, 22, 0.3);
+  }
+  
+  .mode-selector button:hover {
+    background: var(--primary);
+    color: white;
+  }
+  
+  .single-form, .bulk-form {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  }
+  
+  .input-group {
+    margin-bottom: 2rem;
+  }
+  
+  .input-group label {
+    display: block;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 1.1rem;
+  }
+  
+  .input-group input,
+  .bulk-form textarea {
+    width: 100%;
+    padding: 16px;
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    font-size: 1.1rem;
+    transition: border-color 0.3s;
+  }
+  
+  .input-group input:focus,
+  .bulk-form textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.2);
+  }
+  
+  .bulk-form textarea {
+    min-height: 400px;
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+    background: var(--bg-alt);
+  }
+  
+  .bulk-form p {
+    margin-bottom: 1.5rem;
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+  }
+  
+  .orange-btn {
+    width: 100%;
+    padding: 18px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  
+  .orange-btn:hover {
+    background: var(--primary-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(249, 115, 22, 0.3);
+  }
+  
+  .orange-btn:disabled {
+    background: var(--text-muted);
+    cursor: not-allowed;
+    transform: none;
+  }
+  
+  .result-message {
+    margin-top: 3rem;
+    padding: 2rem;
+    border-radius: 16px;
+    text-align: center;
+    font-size: 1.2rem;
+  }
+  
+  .success {
+    background: var(--success-light);
+    color: var(--success);
+    border: 2px solid var(--success-light);
+  }
+  
+  .error {
+    background: var(--danger-bg);
+    color: var(--danger);
+    border: 2px solid var(--danger);
+  }
+  
+  .result-message pre {
+    background: var(--bg);
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: left;
+    margin: 1.5rem 0;
+    overflow-x: auto;
+  }
+  
+  .result-message ul {
+    text-align: left;
+    margin: 1rem 0;
+    padding-left: 2rem;
+  }
+  
+  /* Mobile */
+  @media (max-width: 768px) {
+    .register-students-container h1 {
+      font-size: 2.2rem;
+    }
+  
+    .single-form, .bulk-form {
+      padding: 2rem;
+    }
+  
+    .mode-selector {
+      flex-direction: column;
+      gap: 1rem;
+    }
+  
+    .mode-selector button {
+      width: 100%;
+    }
+  }
